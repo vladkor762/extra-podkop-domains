@@ -1,5 +1,6 @@
 agora.io
 android.chat.openai.com
+anthropic.com
 arbitrum.io
 assets.fxpro.technology
 auth-global.fxpro.technology
@@ -19,6 +20,11 @@ chainid.network
 challenges.cloudflare.com
 chat.openai.com
 chatgpt.com
+claude.ai
+claude.app
+claude.com
+claudemcpcontent.com
+claudeusercontent.com
 client-api-global.fxpro.technology
 contentful.com
 cryptocompare.com
@@ -53,6 +59,7 @@ gc.kis.v2.scr.kaspersky-labs.com
 ggpht.com
 gnosischain.com
 googlevideo.com
+hcaptcha.com
 helius-rpc.com
 humb.apple.com
 ibytedtos.com
